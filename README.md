@@ -9,6 +9,7 @@ Live: -
 | 2410063 | Member     | Bubur Bakar | Promotions | feature-promotions | src/features/promotions |
 
 
+
 ## Features
 | Feature | Problem it solves (who it helps) | Screen / route | Firestore data | Offline strategy |
 |---------|----------------------------------|----------------|----------------|------------------|
