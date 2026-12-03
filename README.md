@@ -6,6 +6,8 @@ Live: -
 | Matric  | Role       | Shop        | Feature | Branch          | Folder               |
 |---------|------------|-------------|---------|-----------------|----------------------|
 | 2415845 | Setup lead | Amiette | Opening hours and sold out | feature-opening-hours | src/features/opening-hours |
+| 2417035 | Setup lead | Amiette | Opening hours and sold out | feature-opening-hours | src/features/opening-hours |
+
 
 
 ## Features
