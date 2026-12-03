@@ -8,6 +8,7 @@ Live: -
 | 2415845 | Setup lead | Amiette     | Opening hours and sold out | feature-opening-hours | src/features/opening-hours |
 | 2410063 | Member     | Bubur Bakar | Ratings and reviews | feature-ratings-and-reviews | src/features/ratings-and-reviews |
 | 2417035 | Member     | Softie Cookies | Favourites | feature-favourites | src/features/favourites |
+| 2410997 | Member     | Aro Cafe    | Promotions | feature-promotions | src/features/promotions |
 
 
 
