@@ -7,6 +7,7 @@ Live: -
 |---------|------------|-------------|---------|-----------------|----------------------|
 | 2415845 | Setup lead | Amiette     | Opening hours and sold out | feature-opening-hours | src/features/opening-hours |
 | 2410063 | Member     | Bubur Bakar | Promotions | feature-promotions | src/features/promotions |
+| 2410997 | Member     | Aro Cafe    | Promotions | feature-promotions | src/features/promotions |
 
 
 
