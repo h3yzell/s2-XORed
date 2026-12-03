@@ -5,15 +5,15 @@ Live: -
 ## Members
 | Matric  | Role       | Shop        | Feature | Branch          | Folder               |
 |---------|------------|-------------|---------|-----------------|----------------------|
-| 2415845 | Setup lead | Amiette | Opening hours and sold out | feature-opening-hours | src/features/opening-hours |
-| 2417035 | Setup lead | Amiette | Opening hours and sold out | feature-opening-hours | src/features/opening-hours |
+| 2415845 | Setup lead | Amiette     | Opening hours and sold out | feature-opening-hours | src/features/opening-hours |
+| 2410063 | Member     | Bubur Bakar | Promotions | feature-promotions | src/features/promotions |
 
 
 
 ## Features
 | Feature | Problem it solves (who it helps) | Screen / route | Firestore data | Offline strategy |
 |---------|----------------------------------|----------------|----------------|------------------|
-| Ratings | Students can't tell which stall is good | /shop/:id (stars) | reviews | Stale-While-Revalidate |
+| Promotions | Vendor creates promo codes; students apply them at checkout       | /shop/:id (stars) | reviews | Stale-While-Revalidate |
 
 ## Run it
 1. git clone https://github.com/h3yzell/s2-XORed.git  && cd s2-XORed
