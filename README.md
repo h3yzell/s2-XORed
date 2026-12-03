@@ -9,6 +9,7 @@ Live: -
 | 2410063 | Member     | Bubur Bakar | Ratings and reviews | feature-ratings-and-reviews | src/features/ratings-and-reviews |
 | 2417035 | Member     | Softie Cookies | Favourites | feature-favourites | src/features/favourites |
 | 2410997 | Member     | Aro Cafe    | Promotions | feature-promotions | src/features/promotions |
+| 2410233 | Member     | La Primera  | Allergen and halal info | feature-allergens | src/features/allergens |
 
 
 
