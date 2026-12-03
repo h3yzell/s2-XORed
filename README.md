@@ -6,7 +6,8 @@ Live: -
 | Matric  | Role       | Shop        | Feature | Branch          | Folder               |
 |---------|------------|-------------|---------|-----------------|----------------------|
 | 2415845 | Setup lead | Amiette     | Opening hours and sold out | feature-opening-hours | src/features/opening-hours |
-| 2410063 | Member     | Bubur Bakar | Promotions | feature-promotions | src/features/promotions |
+| 2410063 | Member     | Bubur Bakar | Ratings and reviews | feature-ratings-and-reviews | src/features/ratings-and-reviews |
+| 2417035 | Member     | Softie Cookies | Favourites | feature-favourites | src/features/favourites |
 
 
 
