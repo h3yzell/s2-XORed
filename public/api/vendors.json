@@ -366,5 +366,113 @@
         "popular": true 
       }
     ]
+  },
+  {
+    "id": "2410233-la-primera",
+    "name": "La Primera",
+    "location": "Mahallah Bilal, Block F",
+    "openHours": "8:00 AM - 10:00 PM",
+    "isOpen": true,
+    "menu": [
+      {
+        "id": "2410233-lp1",
+        "name": "Jjajangmyeon",
+        "description": "Korean noodles smothered in a thick, savory black bean sauce with diced chicken and veggies.",
+        "price": 10.0,
+        "category": "Main Course",
+        "available": true,
+        "popular": true
+      },
+      {
+        "id": "2410233-lp2",
+        "name": "Chipotle",
+        "description": "Smoky chipotle-marinated chicken served over rice, black beans, and fresh salsa.",
+        "price": 12.0,
+        "category": "Main Course",
+        "available": true,
+        "popular": false
+      },
+      {
+        "id": "2410233-lp3",
+        "name": "Japanese Ramen",
+        "description": "Noodle soup in rich savory broth topped with soft-boiled egg and sliced meat.",
+        "price": 11.5,
+        "category": "Main Course",
+        "available": true,
+        "popular": true
+      },
+      {
+        "id": "2410233-lp4",
+        "name": "Beef Tacos",
+        "description": "Soft tortillas stuffed with seasoned ground beef, fresh lettuce, cheese, and salsa.",
+        "price": 9.5,
+        "category": "Main Course",
+        "available": false,
+        "popular": false
+      },
+      {
+        "id": "2410233-lp5",
+        "name": "Mexican Rice Bowl",
+        "description": "Hearty rice bowl topped with seasoned meat, beans, corn, cheese, and sour cream.",
+        "price": 11.0,
+        "category": "Main Course",
+        "available": true,
+        "popular": false
+      },
+      {
+        "id": "2410233-lp6",
+        "name": "Kimbap",
+        "description": "Korean rice roll stuffed with vegetables, egg, and savory fillings wrapped in seaweed.",
+        "price": 7.0,
+        "category": "Side",
+        "available": true,
+        "popular": false
+      },
+      {
+        "id": "2410233-lp7",
+        "name": "Chicken Tenders",
+        "description": "Golden-crispy breaded chicken strips served with dipping sauce.",
+        "price": 8.0,
+        "category": "Side",
+        "available": true,
+        "popular": false
+      },
+      {
+        "id": "2410233-lp8",
+        "name": "Wingstop",
+        "description": "Crispy fried chicken wings tossed in your choice of spicy or savory sauce.",
+        "price": 9.5,
+        "category": "Side",
+        "available": true,
+        "popular": true
+      },
+      {
+        "id": "2410233-lp9",
+        "name": "Croissant with French Hot Chocolate",
+        "description": "Warm, buttery croissant paired with ultra-rich French drinking chocolate.",
+        "price": 9.0,
+        "category": "Dessert",
+        "available": true,
+        "popular": false
+      },
+      {
+        "id": "2410233-lp10",
+        "name": "Crème Brûlée",
+        "description": "Rich vanilla custard base topped with a layer of hardened caramelized sugar.",
+        "price": 7.5,
+        "category": "Dessert",
+        "available": false,
+        "popular": false
+      },
+      {
+        "id": "2410233-lp11",
+        "name": "Crumble Cookies",
+        "description": "Thick, soft-baked specialty cookies topped with gourmet frostings and toppings.",
+        "price": 6.5,
+        "category": "Dessert",
+        "available": true,
+        "popular": false
+      }
+    ]
   }
 ]
